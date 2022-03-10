@@ -24,5 +24,5 @@ page_사대부고1
 * 그는 강원사대부고에서 정보와 프로그래밍 기타 등등을 가르치고 있다.
 * [그가 좋아하는 것](https://blog.kakaocdn.net/dn/cO3aNt/btqNqC6nkl7/t2D9attthY1rzHGGIOtpi0/img.png)
 
-# 기타
-## ??
+## 기타
+`?`
